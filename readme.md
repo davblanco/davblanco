@@ -17,6 +17,5 @@ www.linkedin.com/in/david-blanco-6674b119a">IT Professional</a>!</h1>
 [<img align="left" alt="David | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 [<img align="left" alt="David | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
-[twitter]: https://twitter.com/David
-[instagram]: https://www.instagram.com/David
-[linkedin]: https://linkedin.com/in/David
+
+[linkedin]: www.linkedin.com/in/david-blanco-6674b119a
