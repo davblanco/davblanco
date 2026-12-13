@@ -1,5 +1,5 @@
 <h1>Hi, I'm David, an <a href="
-www.linkedin.com/in/david-blanco-6674b119a">IT Professional</a>☺</h1>
+www.linkedin.com/in/david-blanco-6674b119a">IT Professional</a>!</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
