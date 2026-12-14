@@ -8,7 +8,7 @@ www.linkedin.com/in/david-blanco-6674b119a">IT Professional</a>!</h1>
   - [osTicket: Post-Installation Configuration](https://github.com/davblanco/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/davblanco/ticket-lifecycle)
 - <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/davblanco/configure-ad)
+  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/davblanco/azure-config)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/davblanco/azure-network-protocols)
 
 <h2>🤳Connect with me:</h2>
